@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "Please cite the manuscript when using these results or certificates."
+type: software
+title: "Verification files for Elementary positivity of three-legged spiders and the conjectures of Tom and Wang–Wang"
+authors:
+  - family-names: Wang
+    given-names: David G.L.
+    email: glw@bit.edu.cn
+    affiliation: School of Mathematics and Statistics, Beijing Institute of Technology
+  - family-names: Wang
+    given-names: Watson Z.Y.
+    email: watsonzywang@bit.edu.cn
+    affiliation: School of Mathematics and Statistics, Beijing Institute of Technology
+  - family-names: Zhang
+    given-names: K.
+    email: kai@bit.edu.cn
+    affiliation: School of Mathematics and Statistics, Beijing Institute of Technology
+preferred-citation:
+  type: unpublished
+  title: "Elementary positivity of three-legged spiders and the conjectures of Tom and Wang–Wang"
+  authors:
+    - family-names: Wang
+      given-names: David G.L.
+    - family-names: Wang
+      given-names: Watson Z.Y.
+    - family-names: Zhang
+      given-names: K.
