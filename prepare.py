@@ -34,9 +34,12 @@ def main():
         try:
             with temp.open("wb") as out:
                 for i in range(1, 9):
-                    part = ROOT / "data" / f"short_two.zip.{i:03d}"
+                    name = f"short_two.zip.{i:03d}"
+                    part = ROOT / name
                     if not part.is_file():
-                        raise SystemExit(f"Missing data/{part.name}. Download all eight parts.")
+                        part = ROOT / "data" / name
+                    if not part.is_file():
+                        raise SystemExit(f"Missing {name}. Download all eight parts.")
                     out.write(part.read_bytes())
             check(temp, SHORT)
             temp.rename(dest)

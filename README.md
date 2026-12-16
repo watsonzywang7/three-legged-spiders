@@ -29,7 +29,7 @@ python check_joint.py
 python reduced/check_cells.py
 ```
 
-The first command joins the eight binary parts in [data](data/) into `short_two.zip` and verifies the SHA-256 digests and archive integrity of both certificate collections. Keep the parts together. They cannot be extracted individually. The other two commands check the classification totals and the cell counts against the manuscript.
+The first command joins the eight binary parts (`short_two.zip.001` through `short_two.zip.008`) into `short_two.zip` and verifies the SHA-256 digests and archive integrity of both certificate collections. The script looks for each part in the repository root and then in `data/`. They cannot be extracted individually. The other two commands check the classification totals and the cell counts against the manuscript.
 
 ## Reproducing the proofs
 
